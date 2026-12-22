@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="petals" id="petals" aria-hidden="true"></div>
@@ -69,9 +69,21 @@
   </div>
 </section>
 
+<!-- 小 MV -->
+<section class="mv" id="mv">
+  <h2><span>参</span>星期天万岁</h2>
+  <p class="sub">从周一熬到周日，八个字一天，写成一首小曲子。</p>
+  <div class="mv-stage reveal" id="mv-stage">
+    <canvas id="mv-cv" role="img" aria-label="动画：小白猫从周一开不了机、周二开会到天黑，一路熬到星期天，全世界的樱花都开了"></canvas>
+    <button class="mv-play" id="mv-play" type="button" aria-label="播放星期天万岁"><span id="mv-word">迎接星期天</span></button>
+    <i class="mv-bar" id="mv-bar"></i>
+  </div>
+  <audio id="mv-au" src="audio/mv.mp3?v=6" preload="metadata"></audio>
+</section>
+
 <!-- 搭子招募 -->
 <section class="buddy" id="buddy">
-  <h2><span>参</span>聊天搭子招募令</h2>
+  <h2><span>肆</span>聊天搭子招募令</h2>
   <div class="scroll reveal">
     <h3>可以聊什么</h3>
     <ul class="menu">
@@ -95,7 +107,7 @@
 
 <!-- 解压角 -->
 <section class="relax" id="relax">
-  <h2><span>肆</span>解压角落</h2>
+  <h2><span>伍</span>解压角落</h2>
   <p class="sub">上班累了就来这里待一下，不用钱。</p>
   <div class="toys">
     <article class="toy reveal" id="omikuji">
@@ -202,9 +214,10 @@ const CONTACT = {
   xhs:    '',   // 小红书
 };
 </script>
-<script src="main.js?v=5" defer></script>
-<script src="games.js?v=5" defer></script>
-<script src="love.js?v=5" defer></script>
-<script src="duo.js?v=5" defer></script>
+<script src="main.js?v=6" defer></script>
+<script src="games.js?v=6" defer></script>
+<script src="love.js?v=6" defer></script>
+<script src="duo.js?v=6" defer></script>
+<script src="mv.js?v=6" defer></script>
 </body>
 </html>

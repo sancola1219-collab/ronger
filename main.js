@@ -146,7 +146,8 @@ const setMusic = on => {
 };
 mbtn.onclick = e => { e.stopPropagation(); musicTouched = true; setMusic(bgm.paused || !mbtn.classList.contains('on')); };
 mbtn.addEventListener('pointerdown', () => { musicTouched = true; }, true);
-const autoStart = () => {
+const autoStart = e => {
+  if (e.target.closest && e.target.closest('.mv-stage')) return;   // 点 MV 不开背景音乐
   ['pointerdown', 'keydown', 'touchend'].forEach(ev => removeEventListener(ev, autoStart, true));
   if (!musicTouched && bgm.paused) setMusic(true);
 };
